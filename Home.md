@@ -1,4 +1,5 @@
 Welcome to the stock_prediction_price wiki!
+
 [COS30018 - Project Assignment - Option B.pdf](https://github.com/user-attachments/files/19525172/COS30018.-.Project.Assignment.-.Option.B.pdf)
 
 [Tasks B.1 - Setup.pdf](https://github.com/user-attachments/files/19525174/Tasks.B.1.-.Setup.pdf)
